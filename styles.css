@@ -1,0 +1,96 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e8eef5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 30px;
+  color: #243b53;
+}
+
+h1 {
+  text-align: center;
+  color: #174ea6;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.pricing-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 0 0 200px;
+  border: 2px solid black;
+  border-radius: 15px;
+  padding: 20px;
+  background-color: white;
+  text-align: center;
+  box-shadow: 0 4px 12px #cccccc;
+}
+
+.basic-plan {
+  order: 0;
+  background-color: #ffffff;
+}
+
+.pro-plan {
+  order: 1;
+  flex-grow: 2;
+  background-color: #dbeafe;
+}
+
+.premium-plan {
+  order: 2;
+  background-color: #f3e8ff;
+}
+
+h2 {
+  font-size: 26px;
+  color: #174ea6;
+}
+
+.pricing-card p {
+  font-size: 24px;
+  font-weight: bold;
+  color: #243b53;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  line-height: 2;
+}
+
+li {
+  border-bottom: 1px solid #cccccc;
+  padding: 5px 0;
+}
+
+button {
+  background-color: #174ea6;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #10377a;
+}
