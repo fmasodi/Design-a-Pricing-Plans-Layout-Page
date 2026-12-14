@@ -1,96 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Plans</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Pricing Plans</h1>
 
-* {
-  box-sizing: border-box;
-}
+    <div class="pricing-container">
+      <div class="pricing-card basic-plan">
+        <h2>Basic</h2>
+        <p>$9/month</p>
+        <ul>
+          <li>1 project</li>
+          <li>5 GB storage</li>
+          <li>Email support</li>
+        </ul>
+        <button type="button">Choose Basic</button>
+      </div>
 
-body {
-  background-color: #e8eef5;
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 30px;
-  color: #243b53;
-}
+      <div class="pricing-card pro-plan">
+        <h2>Pro</h2>
+        <p>$19/month</p>
+        <ul>
+          <li>10 projects</li>
+          <li>25 GB storage</li>
+          <li>Priority email support</li>
+        </ul>
+        <button type="button">Choose Pro</button>
+      </div>
 
-h1 {
-  text-align: center;
-  color: #174ea6;
-  font-size: 36px;
-  margin-bottom: 40px;
-}
-
-.pricing-container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 20px;
-  max-width: 1000px;
-  margin: 0 auto;
-}
-
-.pricing-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  flex: 0 0 200px;
-  border: 2px solid black;
-  border-radius: 15px;
-  padding: 20px;
-  background-color: white;
-  text-align: center;
-  box-shadow: 0 4px 12px #cccccc;
-}
-
-.basic-plan {
-  order: 0;
-  background-color: #ffffff;
-}
-
-.pro-plan {
-  order: 1;
-  flex-grow: 2;
-  background-color: #dbeafe;
-}
-
-.premium-plan {
-  order: 2;
-  background-color: #f3e8ff;
-}
-
-h2 {
-  font-size: 26px;
-  color: #174ea6;
-}
-
-.pricing-card p {
-  font-size: 24px;
-  font-weight: bold;
-  color: #243b53;
-}
-
-ul {
-  list-style-type: none;
-  padding: 0;
-  line-height: 2;
-}
-
-li {
-  border-bottom: 1px solid #cccccc;
-  padding: 5px 0;
-}
-
-button {
-  background-color: #174ea6;
-  color: white;
-  font-size: 16px;
-  font-weight: bold;
-  padding: 12px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  margin-top: 20px;
-  transition: background-color 0.3s;
-}
-
-button:hover {
-  background-color: #10377a;
-}
+      <div class="pricing-card premium-plan">
+        <h2>Premium</h2>
+        <p>$29/month</p>
+        <ul>
+          <li>Unlimited projects</li>
+          <li>100 GB storage</li>
+          <li>Priority email and chat support</li>
+        </ul>
+        <button type="button">Choose Premium</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
